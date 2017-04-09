@@ -11,4 +11,3 @@ AD ACL Scanner is developed by Robin Granberg
 ## Command Line
 ![](https://github.com/canix1/ADACLScanner/blob/master/src/adaclscan_commandline.gif)
 
-[download](https://github.com/canix1/ADACLScanner/raw/master/ADACLScan.ps1)
