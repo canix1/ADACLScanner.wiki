@@ -1,11 +1,20 @@
+    Version: 5.4.2
+    29 August, 2017
+
+    *SHA256:* CC03A16FCDFA94B03DD61B0772B481100098D638A85D92B9023F3A143D61FC0E
+
+    *Fixed issues*
+    ** Effective rights report broken, now comparing using SIDs instead of names.
+ 
+    ----
     Version: 5.4.1
     26 August, 2017
 
-    *SHA256:* 
+    *SHA256:* 8CB8785927EE353DEA60C1A0F331795D3AAC08EBF0D8D6D8311CB5A809A7E73D
 
     *Fixed issues*
     ** Compare function got broken report.
- 
+
     ----
     Version: 5.4
     25 August, 2017
