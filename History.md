@@ -1,3 +1,12 @@
+    Version: 5.4.3
+    20 August, 2017
+
+    *SHA256:* 
+
+    *Fixed issues*
+    ** Convert CSV to HTML report was broken, missing parameter added.
+ 
+    ----
     Version: 5.4.2
     29 August, 2017
 
