@@ -1,7 +1,7 @@
     Version: 5.4.3
     20 August, 2017
 
-    *SHA256:* 
+    *SHA256:* 534D84F4B46F63DAE278938873787BCA63CF8A2E1C9BFE3168C8DD06C6572D76
 
     *Fixed issues*
     ** Convert CSV to HTML report was broken, missing parameter added.
