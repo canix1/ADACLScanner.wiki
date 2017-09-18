@@ -1,3 +1,13 @@
+    Version: 5.4.4
+    18 September, 2017
+
+    *SHA256:* 89E4BC55774CA11A432FD731A0CA163CB4E7FF8383DF7E80EA44E6A28DB03227
+
+    *Fixed issues*
+    ** Unresolved schemaGUID string will be written in report instead of nothing.
+    ** Typo corrected 
+ 
+    ----
     Version: 5.4.3
     20 August, 2017
 
