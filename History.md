@@ -1,3 +1,55 @@
+    Version: 5.6.2
+    27 Mars, 2019
+
+    *SHA256:* 55CB7745DB9B5B5CC0E74E7294A5847A49180D96B0A235EED0B7C6D323800905
+
+    *Fixed issues*
+    ** Wrong state of ACE in CSV when running a compare, "New" was shown as "Match"
+    
+    *New Features*
+    ** IF MSHTA.EXE is blocked or missing a browser will show the result in a HTML file. 
+
+    ----
+    Version: 5.6.1
+    9 July, 2018
+
+    *SHA256:* B51FB4F0F794934C98CEBE9E850957D508BCF2AF1FDCC4F06C12929DBC8D8F85
+
+    *Fixed issues*
+    ** Changed CSV file encoding from Unicode to UTF8.
+
+    ----
+    Version: 5.6
+    8 January, 2018
+
+    *SHA256:* 908819F1E2BAAC1B8BDBDB58C4DA7325606173555E1188CBEE22D54E2A3D612A
+
+    *New Features*
+    ** Run effective rights report from the command line.
+    ** New parameter from command line to get modified date of security descriptor in report.
+ 
+    ----
+    Version: 5.5.1
+    8 January, 2018
+
+    *SHA256:* 2206815374C5CDCF4091F177B60CFDADC2B9BFBDBBCE4B208A061AC3B403F115
+
+    *Fixed issues*
+    ** Failed to run compare where objects are missing.
+ 
+    ----
+    Version: 5.5
+    22 October, 2017
+
+    *SHA256:* 7BADE8A248F461325535C1240741AC57133D41EBA1557681A16B9EFE60158F11
+
+    *New Features*
+    ** Supported output format for comparison report now includes CSV and EXCEL.
+
+    *Fixed issues*
+    ** Translation of security principals failed when running compare mode.
+ 
+    ----
     Version: 5.4.4
     18 September, 2017
 
