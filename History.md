@@ -1,3 +1,13 @@
+   Version: 5.6.3
+    16 May, 2019
+
+    *SHA256:* 7DA94C5C41771938FC30D86C1DF2DB5EFCF465B3BD75BE22BADA4949F32108A4
+
+    *Fixed issues*
+    ** Effective rights report did not work. User group membership failed to comapair identity reference.
+
+    ----
+
     Version: 5.6.2
     27 Mars, 2019
 
