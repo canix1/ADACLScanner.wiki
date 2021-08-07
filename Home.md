@@ -12,7 +12,7 @@ AD ACL Scanner is developed by Robin Granberg
 
 * Get the group called "task-user-manage-users" permissions through the whole domain and display it in a HTML report
 
-![](https://github.com/canix1/ADACLScanner/blob/master/src/Group effective permissions.png)
+![]('https://github.com/canix1/ADACLScanner/blob/master/src/Group effective permissions.png')
 
 
 ## Command Line
