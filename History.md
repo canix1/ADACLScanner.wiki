@@ -1,3 +1,13 @@
+
+  **Version: 6.6**
+
+   **08 August, 2021**
+
+   **SHA256:** C957D0BAF9072864F8E62924F975CE635B1A6620EBEBBA3BCFBBD3A2B962556E
+
+   *Fixed issues*
+   * Issues empty rows in HTML report
+
    **Version: 6.5**
 
    **07 August, 2021**
