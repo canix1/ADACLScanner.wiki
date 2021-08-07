@@ -1,3 +1,16 @@
+   **Version: 6.5**
+
+   **07 August, 2021**
+   **SHA256:** 497D6E35D5BE916D1401B405266B2D931F3E1F364E9136D82F19DB516B74F183
+    
+   *Updates*
+   * Add option for showing color coded criticality from command line
+   
+   *Fixed issues*
+   * Issues with Referenced Assemblies System.Drawing 
+   * Issues with PowerShell version checking
+   * Issues with searching for foreign security principals
+
    Version: 5.6.3
     16 May, 2019
 
