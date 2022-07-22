@@ -1,3 +1,14 @@
+**Version: 6.7**
+
+**08 August, 2021**
+
+**SHA256:** 555662D4CCBB940D87869E6295EC7CC74BB85D8C8FC5916EC34D1226704578C5
+
+*Fixed issues*
+* Updated the download function for templates
+
+***
+
 **Version: 6.6**
 
 **08 August, 2021**
