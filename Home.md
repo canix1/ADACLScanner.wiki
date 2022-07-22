@@ -17,12 +17,15 @@ AD ACL Scanner is developed by Robin Granberg
 
 ## CLI
 
-### Help
-`get-help .\ADACLScan.ps1 -Full`
-
 ![](https://github.com/canix1/ADACLScanner/blob/master/src/adaclscan_commandline.gif)
 
+### Help
 To get more information you can run the following.
+`get-help .\ADACLScan.ps1 -Full`
+
+
+
+
 
 
 
