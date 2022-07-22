@@ -15,8 +15,16 @@ AD ACL Scanner is developed by Robin Granberg
 ![](https://github.com/canix1/ADACLScanner/blob/master/src/Group%20effective%20permissions.png)
 
 
-## Command Line
+## CLI
+
+### Help
+`get-help .\ADACLScan.ps1 -Full`
+
 ![](https://github.com/canix1/ADACLScanner/blob/master/src/adaclscan_commandline.gif)
+
+To get more information you can run the following.
+
+
 
 ### Examples
 
