@@ -56,6 +56,7 @@
 ** Changed CSV file encoding from Unicode to UTF8.
 
 ***
+
 **Version: 5.6**
 **8 January, 2018**
 
@@ -76,8 +77,9 @@
 ** Failed to run compare where objects are missing.
 
 ***
-**Version: 5.5
-22 October, 2017
+
+**Version: 5.5**
+**22 October, 2017**
 
 *SHA256:* 7BADE8A248F461325535C1240741AC57133D41EBA1557681A16B9EFE60158F11
 
@@ -88,8 +90,9 @@
 ** Translation of security principals failed when running compare mode.
 
 ***
-**Version: 5.4.4
-18 September, 2017
+
+**Version: 5.4.4**
+**18 September, 2017**
 
 *SHA256:* 89E4BC55774CA11A432FD731A0CA163CB4E7FF8383DF7E80EA44E6A28DB03227
 
@@ -98,8 +101,9 @@
 ** Typo corrected 
 
 ***
-**Version: 5.4.3
-20 August, 2017
+
+**Version: 5.4.3**
+**20 August, 2017**
 
 *SHA256:* 534D84F4B46F63DAE278938873787BCA63CF8A2E1C9BFE3168C8DD06C6572D76
 
@@ -107,8 +111,9 @@
 ** Convert CSV to HTML report was broken, missing parameter added.
 
 ***
-**Version: 5.4.2
-29 August, 2017
+
+**Version: 5.4.2**
+**29 August, 2017**
 
 *SHA256:* CC03A16FCDFA94B03DD61B0772B481100098D638A85D92B9023F3A143D61FC0E
 
@@ -116,8 +121,9 @@
 ** Effective rights report broken, now comparing using SIDs instead of names.
 
 ***
-**Version: 5.4.1
-26 August, 2017
+
+**Version: 5.4.1**
+**26 August, 2017**
 
 *SHA256:* 8CB8785927EE353DEA60C1A0F331795D3AAC08EBF0D8D6D8311CB5A809A7E73D
 
@@ -125,8 +131,9 @@
 ** Compare function got broken report.
 
 ***
-**Version: 5.4
-25 August, 2017
+
+**Version: 5.4**
+**25 August, 2017**
 
 *SHA256:* D6BAC8FD6E4BDA7931329E41F0BAEC4CA4A45232D046C777CC13A74138441C3E
 
@@ -134,8 +141,9 @@
 ** New output format. Save to excel file without excel installed. Both from UI and command line. Requires ImportExcel PowerShell Module.
 
 ***
-**Version: 5.3
-25 August, 2017
+
+**Version: 5.3**
+**25 August, 2017**
 
 *SHA256:* 39193B85E9B9977CF1231D14986D1799216D9AC132461806DC0C0F4F2710B54C
 
@@ -145,8 +153,8 @@
 ** Replaced UNIX endings with Windows endings - exchange12rocks (Kirill Nikolaev)
 
 ***
-**Version: 5.2.1
-30 June, 2017
+**Version: 5.2.1**
+**30 June, 2017**
 
 *SHA256:* 5E80AC4E22EDC19878F1B9504F16EA0CFBA8E0D8DF18972157B0EC86AD6ED0B7
 
@@ -154,8 +162,9 @@
 ** New-GUID not recongnized in Windows PowerShell versions lower than 5.0
 
 ***
-**Version: 5.2
-29 June, 2017
+
+**Version: 5.2**
+**29 June, 2017**
 
 *SHA256:* B378746599D75747F38CD7E8BEEE67F04A62AC0F525E590CB3918C6015E23EC3
 
@@ -165,8 +174,9 @@
 ** Console errors are registered when a machine cannot connect to LDAP 
 
 ***
-**Version: 5.1
-26 April, 2017
+
+**Version: 5.1**
+**26 April, 2017**
 
 *SHA256:* 2EB425DC449B70F2741AEA8E982FADA5D5733D75E259D0B8F86EDD72BB6F10D9
 
@@ -174,8 +184,9 @@
 ** Domain node was not included in the results, unless you used a custom filter.
 
 ***
-**Version: 5.0
-9 April, 2017
+
+**Version: 5.0**
+**9 April, 2017**
 
 *SHA256:* 4DA5B52BECED5829AAE53916CFF1FBF9222D0954F76F683DE90C21CC994C9C5C
 
@@ -191,8 +202,9 @@
 
 
 ***
-**Version: 4.8
-7 February, 2017
+
+**Version: 4.8**
+**7 February, 2017**
 
 *SHA256:* 8FCC040FA75E0593372C3F4397F26F0A1B7418A8B69491C08F565F5C566BA6E1
 
@@ -214,8 +226,9 @@
 ** Fixed typo (Credit to Kirill Nikolaev, Kaspersky Lab) 
 
 ***
-**Version: 4.7.2
-12 January, 2017
+
+**Version: 4.7.2**
+**12 January, 2017**
 
 *SHA256:* C1FDC71E46229EA11482D99EBB80CA1A24C0284D3F01FAC618277EA9C91F98F0
 
@@ -227,10 +240,10 @@
 ** Updated windows size. Increased height to not render a scroll bar under large screen size.
 ** Reduced the window size when it is adapting to smaller screen size.
 
-
 ***
-**Version: 4.7.0
-6 December, 2016
+
+**Version: 4.7.0**
+**6 December, 2016**
 
 *SHA256:* 82DDB2263C7969AF5608246560A340CAB997F554CBE989A816A03C98F0E7582F
 
@@ -243,10 +256,10 @@
 *Fixed issues*
 ** Removed unused LDAP attribute in LDAP search
 
-
 ***
-**Version: 4.6.0
-6 October, 2016
+
+**Version: 4.6.0**
+**6 October, 2016**
 
 *SHA256:* 2E80D4CD580B9EBD2AFC18FCE3614B386BA16ECEA7C416C81CD133B7361A003F
 
@@ -261,8 +274,9 @@
 ** HTML and CSV file output option doesn't display HTA
 
 ***
-**Version: 4.5.0
-19 June, 2016
+
+**Version: 4.5.0**
+**19 June, 2016**
 
 *SHA256:* CDDA9E265995E23F8738A2914E4E05593F692B194C634DF0B4D9FBF1B6DC2298
 
@@ -282,8 +296,9 @@
 ** Put $null to the left in comparison strings.
 
 ***
-**Version: 4.4.0
-16 June, 2016
+
+**Version: 4.4.0**
+**16 June, 2016**
 
 *SHA256:* 2803906C909BB7DE7024FEE981BCE6D927A0826215051AEDD088D61C10F9AB97
 
@@ -294,8 +309,9 @@
 ** Errors when translating NT Identity fixed. 
 
 ***
-**Version: 4.3.0
-2 May, 2016
+
+**Version: 4.3.0**
+**2 May, 2016**
 
 *SHA256:* 3473DDB452DE7640FAB03CAD3E8AAF6A527BDD6A7A311909CFEF9DE0B4B78333
 
@@ -307,8 +323,9 @@
 ** Searching for SID's included built-in groups that did not translate before compare.
 
 ***
-**Version: 4.2.0
-14 April, 2016
+
+**Version: 4.2.0**
+**14 April, 2016**
 
 *SHA256:* F340F6B56F11F879ED8A4C0DDA751FFF9538EE5105B2C0F39C79BED218E985E2:* 
 
@@ -317,8 +334,9 @@
 ** The validated write was never enumerated from the list of ControlAccessRights.
 
 ***
-**Version: 4.1.0
-12 April, 2016
+
+**Version: 4.1.0**
+**12 April, 2016**
 
 *SHA256:* BE7ECB91AA0F819A1796739B0491CA4691DCBE718410CA8A7F9358B600754B2A
 
@@ -327,8 +345,9 @@
 ** Connecting to custom DC did not collected forest info.
 
 ***
-**Version: 4.0.0
-11 April, 2016
+
+**Version: 4.0.0**
+**11 April, 2016**
 
 *SHA256:* C72CD69C0E15C1A9A276485FD5073F958B26B1A777928740C67B7E347F38938B
 
@@ -351,9 +370,11 @@
 ** Solved problem with returning schema version information about Exchange and Lync.
 ** Minor improvements in the GUI. 
 
+
 ***
-**Version: 3.2.0
-7 September, 2015
+
+**Version: 3.2.0**
+**7 September, 2015**
 
 *SHA1:* 61CB4D160B4003FDF51FFACDB777FF0DC28D83D1
 
@@ -361,9 +382,11 @@
 ** Report single or all classSchema objects default security descriptor.
 ** Option to select between DACL or SDDL output of default security descriptors.
 ** Displays forest information like FFL,DFL,Schema Version, Exchange and Lync Schema version.
+
 ***
-**Version: 3.1.0
-2 September, 2015
+
+**Version: 3.1.0**
+**2 September, 2015**
 
 *SHA1:* EBBB7083BE00108B14B661016A0D049EFF092971
 
@@ -371,16 +394,20 @@
 ** Option to show objectClass of objects reported
 ** Option skip ACE's for "Protect object from accidental deletion"
 ** Error control on .Net Framework CLRVersion
+
 ***
-**Version: 3.0.1
-10 July, 2015
+
+**Version: 3.0.1**
+**10 July, 2015**
 
 
 *Fixed issues*
 ** Reporting on modified default security descriptors in Schema did not work in Windows 10 or Windows Server Technical Preview 2.
+
 ***
-**Version: 3.0
-9 July, 2015
+
+**Version: 3.0**
+**9 July, 2015**
 
 *New Features*
 ** You can take a CSV file from one domain and use it for another. With replacing the old DN with the current domains you can resuse reports between domains. You can also replace the (Short domain name)Netbios name security principals.
@@ -393,24 +420,30 @@
 *Fixed issues*
 ** Only the first node in the CSV file was used in the comparison the rest was skipped.
 ** If a node in the CSV file did not exist in AD, the comparison failed.  
+
 ***
+
 **Version: 2.2.2
 7 July, 2015
 
 *Fixed issues*
 ** If you run AD ACL Scanner in Windows 10 or Windows Server Technical Preview 2 you would always get mismatch during comparing. Problem fixed with if statement on System.Enum in PowerShell 5. 
+
 ***
-**Version: 2.2.1
-6 July, 2015
+
+**Version: 2.2.1**
+**6 July, 2015**
 
 *New Features*
 ** Number of excluded objects reported in Log.
 
 *Fixed issues*
 ** Broken scan! Everything are excluded when searching Onelevel or Subtree.
+
 ***
-**Version: 2.2.0
-4 July, 2015
+
+**Version: 2.2.0**
+**4 July, 2015**
 
 *New Features*
 ** Refresh Nodes by right-click container object. 
@@ -451,8 +484,10 @@
 ** Correct name of SPN report file.
 ** Criticality coloring of "Info"-level fixed.
 ** Added error control for enumerating objects.
+
 ***
-**Version: 2.0.3
+
+**Version: 2.0.3**
 **29 October, 2014**
 
 *Fixed issues*
