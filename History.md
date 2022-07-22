@@ -2,6 +2,8 @@
 
 **17 August, 2021**
 
+**SHA256:** BD95616546745446E4CE14EAFB635D7A53BB88F8CA9DD46EED6A01FEE8EE2D1C
+
 *Fixed issues*
 * Missing icons in the browsing view from release 6.8
 
