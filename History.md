@@ -1,3 +1,12 @@
+**Version: 6.8**
+
+**17 August, 2021**
+
+*Fixed issues*
+* Missing icons in the browsing view from release 6.8
+
+***
+
 **Version: 6.7**
 
 **08 August, 2021**
