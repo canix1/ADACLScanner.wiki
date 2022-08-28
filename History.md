@@ -1,3 +1,17 @@
+**Version: 7.1**
+
+**28 Augst, 2022**
+
+**SHA256:** 6BF82CF9845C649557FC02D1E3D0B6A9FB4F827CC7815BF477DD0CB51246DA45
+
+*New Features*
+* Connect using credentials from CLI
+
+**Fixed issues**
+* Get-Perm function, argument's name "Access" is not correct.
+
+***
+
 **Version: 6.8**
 
 **17 August, 2021**
