@@ -1,3 +1,14 @@
+**Version: 7.9**
+
+**12 September, 2023**
+
+**SHA256:** 66394A80A432C978A64D6A490D5C155AECDAAC53BAE5024B00BC5517F445B537
+
+**New Features**
+* Show security descriptor in SDDL format
+
+***
+
 **Version: 7.8**
 
 **13 August, 2023**
