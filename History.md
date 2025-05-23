@@ -15,7 +15,7 @@
 
 **SHA256:** A96A1737301CD29184919A0934A01EA644E319BFC3DF6A4062CC70C52FA2E269
 
-***Fixed issues**
+**Fixed issues**
 * Adjusted the DownloadFile function to include a User Agent string
 
 ***
